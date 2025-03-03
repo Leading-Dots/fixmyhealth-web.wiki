@@ -10,12 +10,12 @@ There are many health issues that are caused by a wrong diet. Obesity is a major
 *  Read some articles on different health conditions.
 *  Login to app
 *  Create a profile
->   Name
->   DOB
->   Address
->   Weight
->   Height.
->   mobile
+> * Name
+> * DOB
+> * Address
+> * Weight
+> * Height.
+> * mobile
 *  Create profiles for family members.
 *  Ask Experts.
 *  Health concern
@@ -26,11 +26,11 @@ There are many health issues that are caused by a wrong diet. Obesity is a major
 *  Respond to docs/experts.
 *  The next concern can only be raised after subscription.
 *  See profile for experts/docs in the app
->   Name
->   Education
->   Introduction
->   Picture
->   Experience
+>   * Name
+>   * Education
+>   * Introduction
+>   * Picture
+>   * Experience
 
 
 ## Doc App user story
@@ -43,12 +43,12 @@ There are many health issues that are caused by a wrong diet. Obesity is a major
 *  Close concern
 *  Block user
 *  Doctor profile
->   Name
->   Education
->   Introduction
->   Picture
->   Experience
-*   Add articles
->   Title
->   Banner pic
->   Text.
+>   * Name
+>   * Education
+>   * Introduction
+>   * Picture
+>   * Experience
+>   * Add articles
+>   * Title
+>   * Banner pic
+>   * Text.
